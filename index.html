@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mix Fruit Store</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <div class="logo">
+      MIX<span>FRUIT</span>
+    </div>
+
+    <a
+      href="https://wa.me/918010895755"
+      target="_blank"
+      class="whatsapp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+  </header>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    FRESH MIX FRUIT GLASS ❤️
+  </div>
+
+  <!-- BANNER -->
+  <section class="banner">
+
+    <div class="banner-content">
+      <h1>🍹</h1>
+      <p>Healthy Mix Fruit Glass</p>
+    </div>
+
+  </section>
+
+  <!-- SEARCH -->
+  <section class="search-box">
+
+    <i class="fa fa-search"></i>
+
+    <input
+      type="text"
+      placeholder="Search products..."
+      id="searchInput"
+    >
+
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+
+    <button class="active">All</button>
+
+  </section>
+
+  <!-- SHOP TITLE -->
+  <section class="shop-title">
+
+    <h2>MIXFRUIT Store</h2>
+
+    <span>OPEN</span>
+
+  </section>
+
+  <!-- PRODUCTS -->
+   <section class="products" id="productContainer">
+
+    <!-- CARD -->
+    <div class="product-card">
+
+      <img
+        src="https://thumbs.dreamstime.com/b/glass-cup-filled-fresh-mixed-fruit-pieces-kiwi-slices-strawberries-blackberries-mango-cubes-create-vibrant-healthy-snack-426146472.jpg"
+      >
+
+      <div class="product-info">
+
+        <h3>Mix Fruit Glass Half</h3>
+
+        <p>
+          Banana, Apple, Grapes, Watermelon,
+          Orange & Mango
+        </p>
+
+        <div class="bottom">
+
+          <h4>₹21</h4>
+
+          <button onclick="addToCart('Mix Fruit Glass Half',21)">
+            Add
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- CARD -->
+    <div class="product-card">
+
+      <img
+        src="https://thumbs.dreamstime.com/b/glass-cup-filled-fresh-mixed-fruit-pieces-kiwi-slices-strawberries-blackberries-mango-cubes-create-vibrant-healthy-snack-426146472.jpg"
+      >
+
+      <div class="product-info">
+
+        <h3>Mix Fruit Glass Full</h3>
+
+        <p>
+          Banana, Apple, Grapes, Watermelon,
+          Orange & Mango
+        </p>
+
+        <div class="bottom">
+
+          <h4>₹29</h4>
+
+          <button onclick="addToCart('Mix Fruit Glass Full',29)">
+            Add
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CART -->
+  <section class="cart-section">
+
+    <h2>🛒 Cart</h2>
+
+    <div id="cartItems"></div>
+
+    <h3 id="total">Total: ₹0</h3>
+
+    <input type="text" id="name" placeholder="Your Name">
+
+    <input type="text" id="phone" placeholder="Phone Number">
+
+    <input type="text" id="address" placeholder="Address">
+
+    <button
+      class="order-btn"
+      onclick="sendWhatsAppOrder()"
+    >
+      Order on WhatsApp
+    </button>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
